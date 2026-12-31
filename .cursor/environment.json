@@ -1,11 +1,8 @@
 {
   "name": "kbl-research",
-  "build": {
-    "dockerfile": "Dockerfile",
-    "context": "."
-  },
-  "install": "bash lab/scripts/research-install.sh",
+  "install": "bash .cursor/install.sh",
   "start": "KBL_RESEARCH_FOREGROUND=1 bash lab/scripts/research-start.sh",
+  "agentCanUpdateSnapshot": true,
   "ports": [
     {
       "name": "kbl-tsdb",
